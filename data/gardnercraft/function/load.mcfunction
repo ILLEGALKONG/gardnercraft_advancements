@@ -1,4 +1,5 @@
 # Gardnercraft pack setup
+scoreboard objectives add gc_timers dummy
 function gardnercraft:track/ensure_trees_wood_forest_scoreboards
 scoreboard objectives add gc_tw_oak_log minecraft.mined:minecraft.oak_log
 scoreboard objectives add gc_tw_spruce_log minecraft.mined:minecraft.spruce_log
