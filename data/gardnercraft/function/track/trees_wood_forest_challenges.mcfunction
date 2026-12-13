@@ -23,17 +23,17 @@ execute if score @s gc_fcl_08 matches 0.. run scoreboard players operation @s gc
 execute if score @s gc_fcl_09 matches 0.. run scoreboard players operation @s gc_fc_leaf_total += @s gc_fcl_09
 execute if score @s gc_fcl_10 matches 0.. run scoreboard players operation @s gc_fc_leaf_total += @s gc_fcl_10
 execute if score @s gc_fcl_11 matches 0.. run scoreboard players operation @s gc_fc_leaf_total += @s gc_fcl_11
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:oak_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:spruce_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:birch_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:jungle_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:acacia_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_propagule"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:cherry_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_sapling"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:azalea"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
-execute if score @s gc_fc_leaf_total matches 1.. if entity @s[nbt={Inventory:[{id:"minecraft:flowering_azalea"}]}] run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:oak_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:spruce_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:birch_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:jungle_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:acacia_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:dark_oak_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:mangrove_propagule run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:cherry_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:pale_oak_sapling run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:azalea run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
+execute if score @s gc_fc_leaf_total matches 1.. if items entity @s container.* minecraft:flowering_azalea run advancement grant @s only gardnercraft:trees_wood/forest/leaf_me_alone
 scoreboard players set @s gc_fcp_01 0
 execute if score @s gc_fcu_01_01 matches 0.. run scoreboard players operation @s gc_fcp_01 += @s gc_fcu_01_01
 execute if score @s gc_fcu_01_02 matches 0.. run scoreboard players operation @s gc_fcp_01 += @s gc_fcu_01_02

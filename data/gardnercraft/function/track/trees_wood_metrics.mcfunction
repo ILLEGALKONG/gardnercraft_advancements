@@ -57,431 +57,431 @@ scoreboard players operation @s gc_tw_logs_total += @s gc_tw_logs_inventory
 execute store result score @s gc_tw_logs_inventory run clear @s minecraft:warped_stem 0
 scoreboard players operation @s gc_tw_logs_total += @s gc_tw_logs_inventory
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_log_seen=true}] if items entity @s container.* minecraft:oak_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_log_seen=true}] if items entity @s container.* minecraft:spruce_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_log_seen=true}] if items entity @s container.* minecraft:birch_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_log_seen=true}] if items entity @s container.* minecraft:jungle_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_log_seen=true}] if items entity @s container.* minecraft:acacia_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_log_seen=true}] if items entity @s container.* minecraft:dark_oak_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_log_seen=true}] if items entity @s container.* minecraft:mangrove_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_log_seen=true}] if items entity @s container.* minecraft:cherry_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_log_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_log"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_log_seen=true}] if items entity @s container.* minecraft:pale_oak_log run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_block_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_block_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_block"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_block_seen=true}] if items entity @s container.* minecraft:bamboo_block run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stem_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stem_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_stem"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stem_seen=true}] if items entity @s container.* minecraft:crimson_stem run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stem_seen=true}] run scoreboard players add @s gc_tw_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stem_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_stem"}]}] run scoreboard players add @s gc_tw_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stem_seen=true}] if items entity @s container.* minecraft:warped_stem run scoreboard players add @s gc_tw_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_wood_seen=true}] if items entity @s container.* minecraft:oak_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_wood_seen=true}] if items entity @s container.* minecraft:spruce_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_wood_seen=true}] if items entity @s container.* minecraft:birch_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_wood_seen=true}] if items entity @s container.* minecraft:jungle_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_wood_seen=true}] if items entity @s container.* minecraft:acacia_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_wood_seen=true}] if items entity @s container.* minecraft:dark_oak_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_wood_seen=true}] if items entity @s container.* minecraft:mangrove_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_wood_seen=true}] if items entity @s container.* minecraft:cherry_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_wood_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_wood"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_wood_seen=true}] if items entity @s container.* minecraft:pale_oak_wood run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hyphae_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hyphae_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_hyphae"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hyphae_seen=true}] if items entity @s container.* minecraft:crimson_hyphae run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hyphae_seen=true}] run scoreboard players add @s gc_tw_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hyphae_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_hyphae"}]}] run scoreboard players add @s gc_tw_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hyphae_seen=true}] if items entity @s container.* minecraft:warped_hyphae run scoreboard players add @s gc_tw_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_oak_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_log_seen=true}] if items entity @s container.* minecraft:stripped_oak_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_spruce_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_log_seen=true}] if items entity @s container.* minecraft:stripped_spruce_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_birch_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_log_seen=true}] if items entity @s container.* minecraft:stripped_birch_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_jungle_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_log_seen=true}] if items entity @s container.* minecraft:stripped_jungle_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_acacia_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_log_seen=true}] if items entity @s container.* minecraft:stripped_acacia_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_dark_oak_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_log_seen=true}] if items entity @s container.* minecraft:stripped_dark_oak_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_mangrove_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_log_seen=true}] if items entity @s container.* minecraft:stripped_mangrove_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_cherry_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_log_seen=true}] if items entity @s container.* minecraft:stripped_cherry_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_log_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_log_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_pale_oak_log"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_log_seen=true}] if items entity @s container.* minecraft:stripped_pale_oak_log run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_bamboo_block_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_bamboo_block_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_bamboo_block"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_bamboo_block_seen=true}] if items entity @s container.* minecraft:stripped_bamboo_block run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_stem_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_stem_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_crimson_stem"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_stem_seen=true}] if items entity @s container.* minecraft:stripped_crimson_stem run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_stem_seen=true}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_stem_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_warped_stem"}]}] run scoreboard players add @s gc_tw_stripped_logs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_stem_seen=true}] if items entity @s container.* minecraft:stripped_warped_stem run scoreboard players add @s gc_tw_stripped_logs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_oak_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_oak_wood_seen=true}] if items entity @s container.* minecraft:stripped_oak_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_spruce_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_spruce_wood_seen=true}] if items entity @s container.* minecraft:stripped_spruce_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_birch_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_birch_wood_seen=true}] if items entity @s container.* minecraft:stripped_birch_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_jungle_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_jungle_wood_seen=true}] if items entity @s container.* minecraft:stripped_jungle_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_acacia_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_acacia_wood_seen=true}] if items entity @s container.* minecraft:stripped_acacia_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_dark_oak_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_dark_oak_wood_seen=true}] if items entity @s container.* minecraft:stripped_dark_oak_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_mangrove_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_mangrove_wood_seen=true}] if items entity @s container.* minecraft:stripped_mangrove_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_cherry_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_cherry_wood_seen=true}] if items entity @s container.* minecraft:stripped_cherry_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_wood_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_wood_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_pale_oak_wood"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_pale_oak_wood_seen=true}] if items entity @s container.* minecraft:stripped_pale_oak_wood run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_hyphae_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_hyphae_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_crimson_hyphae"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_crimson_hyphae_seen=true}] if items entity @s container.* minecraft:stripped_crimson_hyphae run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_hyphae_seen=true}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_hyphae_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:stripped_warped_hyphae"}]}] run scoreboard players add @s gc_tw_stripped_wood_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/stripped_warped_hyphae_seen=true}] if items entity @s container.* minecraft:stripped_warped_hyphae run scoreboard players add @s gc_tw_stripped_wood_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_planks_seen=true}] if items entity @s container.* minecraft:oak_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_planks_seen=true}] if items entity @s container.* minecraft:spruce_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_planks_seen=true}] if items entity @s container.* minecraft:birch_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_planks_seen=true}] if items entity @s container.* minecraft:jungle_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_planks_seen=true}] if items entity @s container.* minecraft:acacia_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_planks_seen=true}] if items entity @s container.* minecraft:dark_oak_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_planks_seen=true}] if items entity @s container.* minecraft:mangrove_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_planks_seen=true}] if items entity @s container.* minecraft:cherry_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_planks_seen=true}] if items entity @s container.* minecraft:pale_oak_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_planks_seen=true}] if items entity @s container.* minecraft:bamboo_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_mosaic"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_seen=true}] if items entity @s container.* minecraft:bamboo_mosaic run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_planks_seen=true}] if items entity @s container.* minecraft:crimson_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_planks_seen=true}] run scoreboard players add @s gc_tw_planks_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_planks_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_planks"}]}] run scoreboard players add @s gc_tw_planks_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_planks_seen=true}] if items entity @s container.* minecraft:warped_planks run scoreboard players add @s gc_tw_planks_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_stairs_seen=true}] if items entity @s container.* minecraft:oak_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_stairs_seen=true}] if items entity @s container.* minecraft:spruce_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_stairs_seen=true}] if items entity @s container.* minecraft:birch_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_stairs_seen=true}] if items entity @s container.* minecraft:jungle_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_stairs_seen=true}] if items entity @s container.* minecraft:acacia_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_stairs_seen=true}] if items entity @s container.* minecraft:dark_oak_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_stairs_seen=true}] if items entity @s container.* minecraft:mangrove_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_stairs_seen=true}] if items entity @s container.* minecraft:cherry_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_stairs_seen=true}] if items entity @s container.* minecraft:pale_oak_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_stairs_seen=true}] if items entity @s container.* minecraft:bamboo_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_mosaic_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_stairs_seen=true}] if items entity @s container.* minecraft:bamboo_mosaic_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_stairs_seen=true}] if items entity @s container.* minecraft:crimson_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stairs_seen=true}] run scoreboard players add @s gc_tw_stairs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stairs_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_stairs"}]}] run scoreboard players add @s gc_tw_stairs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_stairs_seen=true}] if items entity @s container.* minecraft:warped_stairs run scoreboard players add @s gc_tw_stairs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_slab_seen=true}] if items entity @s container.* minecraft:oak_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_slab_seen=true}] if items entity @s container.* minecraft:spruce_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_slab_seen=true}] if items entity @s container.* minecraft:birch_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_slab_seen=true}] if items entity @s container.* minecraft:jungle_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_slab_seen=true}] if items entity @s container.* minecraft:acacia_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_slab_seen=true}] if items entity @s container.* minecraft:dark_oak_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_slab_seen=true}] if items entity @s container.* minecraft:mangrove_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_slab_seen=true}] if items entity @s container.* minecraft:cherry_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_slab_seen=true}] if items entity @s container.* minecraft:pale_oak_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_slab_seen=true}] if items entity @s container.* minecraft:bamboo_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_mosaic_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_mosaic_slab_seen=true}] if items entity @s container.* minecraft:bamboo_mosaic_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_slab_seen=true}] if items entity @s container.* minecraft:crimson_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_slab_seen=true}] run scoreboard players add @s gc_tw_slabs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_slab_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_slab"}]}] run scoreboard players add @s gc_tw_slabs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_slab_seen=true}] if items entity @s container.* minecraft:warped_slab run scoreboard players add @s gc_tw_slabs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_seen=true}] if items entity @s container.* minecraft:oak_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_seen=true}] if items entity @s container.* minecraft:spruce_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_seen=true}] if items entity @s container.* minecraft:birch_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_seen=true}] if items entity @s container.* minecraft:jungle_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_seen=true}] if items entity @s container.* minecraft:acacia_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_seen=true}] if items entity @s container.* minecraft:dark_oak_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_seen=true}] if items entity @s container.* minecraft:mangrove_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_seen=true}] if items entity @s container.* minecraft:cherry_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_seen=true}] if items entity @s container.* minecraft:pale_oak_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_seen=true}] if items entity @s container.* minecraft:bamboo_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_seen=true}] if items entity @s container.* minecraft:crimson_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_seen=true}] run scoreboard players add @s gc_tw_fences_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_fence"}]}] run scoreboard players add @s gc_tw_fences_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_seen=true}] if items entity @s container.* minecraft:warped_fence run scoreboard players add @s gc_tw_fences_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_fence_gate_seen=true}] if items entity @s container.* minecraft:oak_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_fence_gate_seen=true}] if items entity @s container.* minecraft:spruce_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_fence_gate_seen=true}] if items entity @s container.* minecraft:birch_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_fence_gate_seen=true}] if items entity @s container.* minecraft:jungle_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_fence_gate_seen=true}] if items entity @s container.* minecraft:acacia_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_fence_gate_seen=true}] if items entity @s container.* minecraft:dark_oak_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_fence_gate_seen=true}] if items entity @s container.* minecraft:mangrove_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_fence_gate_seen=true}] if items entity @s container.* minecraft:cherry_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_fence_gate_seen=true}] if items entity @s container.* minecraft:pale_oak_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_fence_gate_seen=true}] if items entity @s container.* minecraft:bamboo_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_fence_gate_seen=true}] if items entity @s container.* minecraft:crimson_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_gate_seen=true}] run scoreboard players add @s gc_tw_fence_gates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_gate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_fence_gate"}]}] run scoreboard players add @s gc_tw_fence_gates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_fence_gate_seen=true}] if items entity @s container.* minecraft:warped_fence_gate run scoreboard players add @s gc_tw_fence_gates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_door_seen=true}] if items entity @s container.* minecraft:oak_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_door_seen=true}] if items entity @s container.* minecraft:spruce_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_door_seen=true}] if items entity @s container.* minecraft:birch_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_door_seen=true}] if items entity @s container.* minecraft:jungle_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_door_seen=true}] if items entity @s container.* minecraft:acacia_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_door_seen=true}] if items entity @s container.* minecraft:dark_oak_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_door_seen=true}] if items entity @s container.* minecraft:mangrove_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_door_seen=true}] if items entity @s container.* minecraft:cherry_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_door_seen=true}] if items entity @s container.* minecraft:pale_oak_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_door_seen=true}] if items entity @s container.* minecraft:bamboo_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_door_seen=true}] if items entity @s container.* minecraft:crimson_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_door_seen=true}] run scoreboard players add @s gc_tw_doors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_door_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_door"}]}] run scoreboard players add @s gc_tw_doors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_door_seen=true}] if items entity @s container.* minecraft:warped_door run scoreboard players add @s gc_tw_doors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_trapdoor_seen=true}] if items entity @s container.* minecraft:oak_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_trapdoor_seen=true}] if items entity @s container.* minecraft:spruce_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_trapdoor_seen=true}] if items entity @s container.* minecraft:birch_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_trapdoor_seen=true}] if items entity @s container.* minecraft:jungle_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_trapdoor_seen=true}] if items entity @s container.* minecraft:acacia_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_trapdoor_seen=true}] if items entity @s container.* minecraft:dark_oak_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_trapdoor_seen=true}] if items entity @s container.* minecraft:mangrove_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_trapdoor_seen=true}] if items entity @s container.* minecraft:cherry_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_trapdoor_seen=true}] if items entity @s container.* minecraft:pale_oak_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_trapdoor_seen=true}] if items entity @s container.* minecraft:bamboo_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_trapdoor_seen=true}] if items entity @s container.* minecraft:crimson_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_trapdoor_seen=true}] run scoreboard players add @s gc_tw_trapdoors_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_trapdoor_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_trapdoor"}]}] run scoreboard players add @s gc_tw_trapdoors_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_trapdoor_seen=true}] if items entity @s container.* minecraft:warped_trapdoor run scoreboard players add @s gc_tw_trapdoors_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_pressure_plate_seen=true}] if items entity @s container.* minecraft:oak_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_pressure_plate_seen=true}] if items entity @s container.* minecraft:spruce_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_pressure_plate_seen=true}] if items entity @s container.* minecraft:birch_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_pressure_plate_seen=true}] if items entity @s container.* minecraft:jungle_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_pressure_plate_seen=true}] if items entity @s container.* minecraft:acacia_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_pressure_plate_seen=true}] if items entity @s container.* minecraft:dark_oak_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_pressure_plate_seen=true}] if items entity @s container.* minecraft:mangrove_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_pressure_plate_seen=true}] if items entity @s container.* minecraft:cherry_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_pressure_plate_seen=true}] if items entity @s container.* minecraft:pale_oak_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_pressure_plate_seen=true}] if items entity @s container.* minecraft:bamboo_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_pressure_plate_seen=true}] if items entity @s container.* minecraft:crimson_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_pressure_plate_seen=true}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_pressure_plate_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_pressure_plate"}]}] run scoreboard players add @s gc_tw_pressure_plates_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_pressure_plate_seen=true}] if items entity @s container.* minecraft:warped_pressure_plate run scoreboard players add @s gc_tw_pressure_plates_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_button_seen=true}] if items entity @s container.* minecraft:oak_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_button_seen=true}] if items entity @s container.* minecraft:spruce_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_button_seen=true}] if items entity @s container.* minecraft:birch_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_button_seen=true}] if items entity @s container.* minecraft:jungle_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_button_seen=true}] if items entity @s container.* minecraft:acacia_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_button_seen=true}] if items entity @s container.* minecraft:dark_oak_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_button_seen=true}] if items entity @s container.* minecraft:mangrove_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_button_seen=true}] if items entity @s container.* minecraft:cherry_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_button_seen=true}] if items entity @s container.* minecraft:pale_oak_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_button_seen=true}] if items entity @s container.* minecraft:bamboo_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_button_seen=true}] if items entity @s container.* minecraft:crimson_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_button_seen=true}] run scoreboard players add @s gc_tw_buttons_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_button_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_button"}]}] run scoreboard players add @s gc_tw_buttons_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_button_seen=true}] if items entity @s container.* minecraft:warped_button run scoreboard players add @s gc_tw_buttons_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_shelf_seen=true}] if items entity @s container.* minecraft:oak_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_shelf_seen=true}] if items entity @s container.* minecraft:spruce_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_shelf_seen=true}] if items entity @s container.* minecraft:birch_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_shelf_seen=true}] if items entity @s container.* minecraft:jungle_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_shelf_seen=true}] if items entity @s container.* minecraft:acacia_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_shelf_seen=true}] if items entity @s container.* minecraft:dark_oak_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_shelf_seen=true}] if items entity @s container.* minecraft:mangrove_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_shelf_seen=true}] if items entity @s container.* minecraft:cherry_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_shelf_seen=true}] if items entity @s container.* minecraft:pale_oak_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_shelf_seen=true}] if items entity @s container.* minecraft:bamboo_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_shelf_seen=true}] if items entity @s container.* minecraft:crimson_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_shelf_seen=true}] run scoreboard players add @s gc_tw_shelves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_shelf_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_shelf"}]}] run scoreboard players add @s gc_tw_shelves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_shelf_seen=true}] if items entity @s container.* minecraft:warped_shelf run scoreboard players add @s gc_tw_shelves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sign_seen=true}] if items entity @s container.* minecraft:oak_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sign_seen=true}] if items entity @s container.* minecraft:spruce_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sign_seen=true}] if items entity @s container.* minecraft:birch_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sign_seen=true}] if items entity @s container.* minecraft:jungle_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sign_seen=true}] if items entity @s container.* minecraft:acacia_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sign_seen=true}] if items entity @s container.* minecraft:dark_oak_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_sign_seen=true}] if items entity @s container.* minecraft:mangrove_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sign_seen=true}] if items entity @s container.* minecraft:cherry_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sign_seen=true}] if items entity @s container.* minecraft:pale_oak_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_sign_seen=true}] if items entity @s container.* minecraft:bamboo_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_sign_seen=true}] if items entity @s container.* minecraft:crimson_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_sign_seen=true}] run scoreboard players add @s gc_tw_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_sign"}]}] run scoreboard players add @s gc_tw_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_sign_seen=true}] if items entity @s container.* minecraft:warped_sign run scoreboard players add @s gc_tw_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_hanging_sign_seen=true}] if items entity @s container.* minecraft:oak_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_hanging_sign_seen=true}] if items entity @s container.* minecraft:spruce_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_hanging_sign_seen=true}] if items entity @s container.* minecraft:birch_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_hanging_sign_seen=true}] if items entity @s container.* minecraft:jungle_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_hanging_sign_seen=true}] if items entity @s container.* minecraft:acacia_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_hanging_sign_seen=true}] if items entity @s container.* minecraft:dark_oak_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_hanging_sign_seen=true}] if items entity @s container.* minecraft:mangrove_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_hanging_sign_seen=true}] if items entity @s container.* minecraft:cherry_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_hanging_sign_seen=true}] if items entity @s container.* minecraft:pale_oak_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_hanging_sign_seen=true}] if items entity @s container.* minecraft:bamboo_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:crimson_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/crimson_hanging_sign_seen=true}] if items entity @s container.* minecraft:crimson_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hanging_sign_seen=true}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hanging_sign_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:warped_hanging_sign"}]}] run scoreboard players add @s gc_tw_hanging_signs_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/warped_hanging_sign_seen=true}] if items entity @s container.* minecraft:warped_hanging_sign run scoreboard players add @s gc_tw_hanging_signs_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_boat_seen=true}] if items entity @s container.* minecraft:oak_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_boat_seen=true}] if items entity @s container.* minecraft:spruce_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_boat_seen=true}] if items entity @s container.* minecraft:birch_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_boat_seen=true}] if items entity @s container.* minecraft:jungle_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_boat_seen=true}] if items entity @s container.* minecraft:acacia_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_boat_seen=true}] if items entity @s container.* minecraft:dark_oak_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_boat_seen=true}] if items entity @s container.* minecraft:mangrove_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_boat_seen=true}] if items entity @s container.* minecraft:cherry_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_boat_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_boat"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_boat_seen=true}] if items entity @s container.* minecraft:pale_oak_boat run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_raft_seen=true}] run scoreboard players add @s gc_tw_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_raft_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_raft"}]}] run scoreboard players add @s gc_tw_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_raft_seen=true}] if items entity @s container.* minecraft:bamboo_raft run scoreboard players add @s gc_tw_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_chest_boat_seen=true}] if items entity @s container.* minecraft:oak_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_chest_boat_seen=true}] if items entity @s container.* minecraft:spruce_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_chest_boat_seen=true}] if items entity @s container.* minecraft:birch_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_chest_boat_seen=true}] if items entity @s container.* minecraft:jungle_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_chest_boat_seen=true}] if items entity @s container.* minecraft:acacia_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_chest_boat_seen=true}] if items entity @s container.* minecraft:dark_oak_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_chest_boat_seen=true}] if items entity @s container.* minecraft:mangrove_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_chest_boat_seen=true}] if items entity @s container.* minecraft:cherry_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_chest_boat_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_chest_boat_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_chest_boat"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_chest_boat_seen=true}] if items entity @s container.* minecraft:pale_oak_chest_boat run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_chest_raft_seen=true}] run scoreboard players add @s gc_tw_chest_boats_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_chest_raft_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:bamboo_chest_raft"}]}] run scoreboard players add @s gc_tw_chest_boats_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/bamboo_chest_raft_seen=true}] if items entity @s container.* minecraft:bamboo_chest_raft run scoreboard players add @s gc_tw_chest_boats_unique 1
 execute if score @s gc_tw_logs_unique matches 3.. run advancement grant @s only gardnercraft:trees_wood/logs/loggy
 execute if score @s gc_tw_logs_unique matches 5.. run advancement grant @s only gardnercraft:trees_wood/logs/log_researcher
 execute if score @s gc_tw_logs_unique matches 10.. run advancement grant @s only gardnercraft:trees_wood/logs/log_collector
@@ -551,49 +551,49 @@ execute if score @s gc_tw_chest_boats_unique matches 5.. run advancement grant @
 execute if score @s gc_tw_chest_boats_unique matches 10.. run advancement grant @s only gardnercraft:trees_wood/chest_boats/boat_with_chest_collector
 execute if score @s gc_tw_chest_boats_unique matches 10.. run advancement grant @s only gardnercraft:trees_wood/chest_boats/boat_with_chest_overachiever
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_leaves_seen=true}] if items entity @s container.* minecraft:oak_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_leaves_seen=true}] if items entity @s container.* minecraft:spruce_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_leaves_seen=true}] if items entity @s container.* minecraft:birch_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_leaves_seen=true}] if items entity @s container.* minecraft:jungle_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_leaves_seen=true}] if items entity @s container.* minecraft:acacia_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_leaves_seen=true}] if items entity @s container.* minecraft:dark_oak_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_leaves_seen=true}] if items entity @s container.* minecraft:mangrove_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_leaves_seen=true}] if items entity @s container.* minecraft:cherry_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_leaves_seen=true}] if items entity @s container.* minecraft:pale_oak_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:azalea_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_leaves_seen=true}] if items entity @s container.* minecraft:azalea_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_leaves_seen=true}] run scoreboard players add @s gc_tw_leaves_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_leaves_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:flowering_azalea_leaves"}]}] run scoreboard players add @s gc_tw_leaves_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_leaves_seen=true}] if items entity @s container.* minecraft:flowering_azalea_leaves run scoreboard players add @s gc_tw_leaves_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:oak_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/oak_sapling_seen=true}] if items entity @s container.* minecraft:oak_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:spruce_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/spruce_sapling_seen=true}] if items entity @s container.* minecraft:spruce_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:birch_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/birch_sapling_seen=true}] if items entity @s container.* minecraft:birch_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:jungle_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/jungle_sapling_seen=true}] if items entity @s container.* minecraft:jungle_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:acacia_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/acacia_sapling_seen=true}] if items entity @s container.* minecraft:acacia_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:dark_oak_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/dark_oak_sapling_seen=true}] if items entity @s container.* minecraft:dark_oak_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_propagule_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_propagule_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:mangrove_propagule"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/mangrove_propagule_seen=true}] if items entity @s container.* minecraft:mangrove_propagule run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:cherry_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/cherry_sapling_seen=true}] if items entity @s container.* minecraft:cherry_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sapling_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sapling_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:pale_oak_sapling"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/pale_oak_sapling_seen=true}] if items entity @s container.* minecraft:pale_oak_sapling run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:azalea"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/azalea_seen=true}] if items entity @s container.* minecraft:azalea run scoreboard players add @s gc_tw_saplings_unique 1
 execute if entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_seen=true}] run scoreboard players add @s gc_tw_saplings_unique 1
-execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_seen=true}] if entity @s[nbt={Inventory:[{id:"minecraft:flowering_azalea"}]}] run scoreboard players add @s gc_tw_saplings_unique 1
+execute unless entity @s[advancements={gardnercraft:trees_wood/tracker/flowering_azalea_seen=true}] if items entity @s container.* minecraft:flowering_azalea run scoreboard players add @s gc_tw_saplings_unique 1
 execute if score @s gc_tw_shelves_unique matches 3.. run advancement grant @s only gardnercraft:trees_wood/shelves/shelfy
 execute if score @s gc_tw_shelves_unique matches 5.. run advancement grant @s only gardnercraft:trees_wood/shelves/shelf_researcher
 execute if score @s gc_tw_shelves_unique matches 10.. run advancement grant @s only gardnercraft:trees_wood/shelves/shelf_collector
